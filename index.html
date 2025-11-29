@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rock Paper Scissors – Advanced</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Rock Paper Scissors</h1>
+
+  <!-- Difficulty Selector -->
+  <label>Difficulty:</label>
+  <select id="difficulty-select">
+    <option value="easy">Easy</option>
+    <option value="normal">Normal</option>
+    <option value="hard">Hard</option>
+  </select>
+
+  <!-- Theme Selector -->
+  <label>Theme:</label>
+  <select id="theme-select">
+    <option value="">Default</option>
+    <option value="dark">Dark Mode</option>
+    <option value="emoji">Emoji Mode</option>
+    <option value="meme">Meme Mode</option>
+  </select>
+
+  <!-- Choices -->
+  <div id="choices">
+    <button id="rock">Rock</button>
+    <button id="paper">Paper</button>
+    <button id="scissors">Scissors</button>
+  </div>
+
+  <!-- Result -->
+  <div id="result">Make your move!</div>
+
+  <!-- Scoreboard -->
+  <div id="score">
+    <p>Player Score: <span id="player-score">0</span></p>
+    <p>Computer Score: <span id="computer-score">0</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

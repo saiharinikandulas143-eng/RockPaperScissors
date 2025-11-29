@@ -1,0 +1,75 @@
+/* Center content */
+body {
+  text-align: center;
+  font-family: sans-serif;
+  margin-top: 40px;
+  transition: background 0.3s ease;
+}
+
+/* Buttons */
+button {
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #eee;
+}
+
+/* Result */
+#result {
+  margin-top: 20px;
+  font-size: 1.4rem;
+  min-height: 2rem;
+}
+
+/* Win animation */
+@keyframes celebrate {
+  0% { transform: scale(1); color: black; }
+  50% { transform: scale(1.25); color: green; }
+  100% { transform: scale(1); color: black; }
+}
+
+#result.win {
+  animation: celebrate 0.6s ease-out;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #222;
+  color: #eee;
+}
+
+body.dark button {
+  background: #444;
+  color: white;
+  border-color: white;
+}
+
+/* Emoji Mode */
+body.emoji button {
+  font-size: 2rem;
+}
+
+/* Meme Mode */
+body.meme {
+  background-size: cover 50% 50%;
+  background-repeat: no-repeat !important;
+  background-position: center top, 50% 20% !important;
+  background-attachment: fixed;
+  color:black;
+  width:100%
+}
+
+body.meme #score p,
+body.meme #result,
+body.meme h1,
+body.meme label,
+body.meme select {
+  color: black;
+}
